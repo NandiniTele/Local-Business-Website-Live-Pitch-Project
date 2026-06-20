@@ -1,0 +1,806 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Experience premium luxury wellness at Aura Spa & Lounge in Austin, TX. Book massages, facials, and skin treatments. Recharge your mind and body today.">
+    <meta name="keywords" content="spa austin tx, luxury massage, facial treatment, skin care austin, wellness center, aura spa, body treatments">
+    <meta name="author" content="Aura Spa & Lounge">
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://auraspalounge.com/">
+    <meta property="og:title" content="Aura Spa & Lounge | Premium Wellness & Massage in Austin, TX">
+    <meta property="og:description" content="Experience premium luxury wellness at Aura Spa & Lounge in Austin, TX. Book massages, facials, and skin treatments.">
+    <meta property="og:image" content="https://images.unsplash.com/photo-1540555700478-4be289fbecef?auto=format&fit=crop&q=80&w=1200">
+
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="https://auraspalounge.com/">
+    <meta property="twitter:title" content="Aura Spa & Lounge | Premium Wellness & Massage in Austin, TX">
+    <meta property="twitter:description" content="Experience premium luxury wellness at Aura Spa & Lounge in Austin, TX. Book massages, facials, and skin treatments.">
+    <meta property="twitter:image" content="https://images.unsplash.com/photo-1540555700478-4be289fbecef?auto=format&fit=crop&q=80&w=1200">
+
+    <title>Aura Spa & Lounge | Premium Luxury Wellness & Salon, Austin TX</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Header & Navigation -->
+    <header class="main-header">
+        <div class="container nav-container">
+            <a href="#" class="logo">
+                <span class="gold-text">AURA</span> <span class="thin-text">Spa & Lounge</span>
+            </a>
+            
+            <nav class="nav-menu" id="navMenu">
+                <ul>
+                    <li><a href="#" class="nav-link active">Home</a></li>
+                    <li><a href="#about" class="nav-link">About</a></li>
+                    <li><a href="#services" class="nav-link">Services</a></li>
+                    <li><a href="#gallery" class="nav-link">Gallery</a></li>
+                    <li><a href="#testimonials" class="nav-link">Reviews</a></li>
+                    <li><a href="#faq" class="nav-link">FAQ</a></li>
+                    <li><a href="#contact" class="nav-link">Contact</a></li>
+                </ul>
+            </nav>
+            
+            <div class="nav-actions">
+                <button class="btn-sound" id="soundscapeToggle" aria-label="Toggle Spa Music">
+                    <i class="fa-solid fa-volume-xmark"></i> <span>Play Music</span>
+                </button>
+                <button class="btn btn-primary open-modal-btn">Book Now</button>
+                <button class="mobile-nav-toggle" aria-label="Toggle Navigation" id="mobileNavToggle">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-overlay"></div>
+        <div class="container hero-container">
+            <div class="hero-content">
+                <span class="hero-subtitle animate-fade-in">Rejuvenate Your Mind, Body & Soul</span>
+                <h1 class="hero-title animate-slide-up">Sanctuary of <br><span class="gold-text">Pure Serenity</span></h1>
+                <p class="hero-description animate-fade-in-delay">Indulge in award-winning therapeutic massages, skin treatments, and customized wellness journeys in the heart of Austin, Texas.</p>
+                <div class="hero-actions animate-fade-in-delay">
+                    <button class="btn btn-primary btn-large open-modal-btn"><i class="fa-regular fa-calendar-check"></i> Book Appointment</button>
+                    <a href="tel:+15125550199" class="btn btn-outline btn-large"><i class="fa-solid fa-phone"></i> Call Now</a>
+                    <a href="https://maps.google.com/?q=Aura+Spa+Austin+TX" target="_blank" rel="noopener" class="btn btn-text btn-large"><i class="fa-solid fa-location-dot"></i> Get Directions</a>
+                </div>
+            </div>
+        </div>
+        <!-- Scroll Down Indicator -->
+        <a href="#about" class="scroll-down" aria-label="Scroll Down">
+            <span class="mouse-icon">
+                <span class="wheel"></span>
+            </span>
+        </a>
+    </section>
+
+    <!-- About Section -->
+    <section class="about section-padding" id="about">
+        <div class="container">
+            <div class="grid-2">
+                <div class="about-image-wrapper animate-on-scroll" data-animation="fade-in-left">
+                    <div class="experience-badge">
+                        <span class="number">10+</span>
+                        <span class="text">Years of Excellence</span>
+                    </div>
+                    <img src="https://images.unsplash.com/photo-1540555700478-4be289fbecef?auto=format&fit=crop&q=80&w=800" alt="Relaxing Spa Session" class="about-img main-img">
+                    <img src="https://images.unsplash.com/photo-1600334089648-b0d9d3028eb2?auto=format&fit=crop&q=80&w=600" alt="Hot Stones Massage" class="about-img secondary-img">
+                </div>
+                <div class="about-content animate-on-scroll" data-animation="fade-in-right">
+                    <span class="section-subtitle">Our Philosophy</span>
+                    <h2 class="section-title">An Oasis of Holistic Wellness & Comfort</h2>
+                    <p class="section-text lead-text">Founded on the belief that self-care is essential, not luxurious, Aura Spa & Lounge provides a peaceful sanctuary to escape the rush of modern life.</p>
+                    <p class="section-text">Our therapists are certified specialists who blend ancient restorative techniques with modern scientific wellness practices. Every session is fully customized to your specific posture, skin biology, and emotional wellness needs.</p>
+                    
+                    <div class="features-list">
+                        <div class="feature-item">
+                            <div class="feature-icon"><i class="fa-solid fa-award"></i></div>
+                            <div class="feature-info">
+                                <h3>Award-Winning Therapists</h3>
+                                <p>Certified practitioners with intensive training in clinical massage & skincare.</p>
+                            </div>
+                        </div>
+                        <div class="feature-item">
+                            <div class="feature-icon"><i class="fa-solid fa-leaf"></i></div>
+                            <div class="feature-info">
+                                <h3>100% Organic Products</h3>
+                                <p>We exclusively use botanical, toxin-free, cruelty-free premium essential oils and serums.</p>
+                            </div>
+                        </div>
+                        <div class="feature-item">
+                            <div class="feature-icon"><i class="fa-solid fa-sparkles"></i></div>
+                            <div class="feature-info">
+                                <h3>Premium Tailored Care</h3>
+                                <p>Each massage and facial is calibrated specifically to your body's stress points.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services / Menu Section -->
+    <section class="services section-padding section-bg" id="services">
+        <div class="container">
+            <div class="section-header center-align animate-on-scroll">
+                <span class="section-subtitle">Our Premium Offerings</span>
+                <h2 class="section-title">Nurture Your Senses</h2>
+                <p class="section-description">Choose from our curated signature treatments designed to release muscle tension, cleanse the dermis, and soothe the mind.</p>
+            </div>
+
+            <!-- Interactive Quiz Card -->
+            <div class="quiz-container animate-on-scroll" data-animation="fade-in-up">
+                <div class="quiz-intro" id="quizIntro">
+                    <div class="quiz-badge"><i class="fa-solid fa-sparkles"></i> Guided Experience</div>
+                    <h3>Find Your Perfect Wellness Ritual</h3>
+                    <p>Unsure which therapeutic massage or skincare treatment fits your current body tension levels? Take our 30-second sensory questionnaire for a custom recommendation.</p>
+                    <button class="btn btn-primary" id="startQuizBtn">Start Sensory Finder</button>
+                </div>
+                <div class="quiz-step hidden" id="quizStep">
+                    <div class="quiz-header">
+                        <span class="quiz-step-count" id="quizStepCount">Question 1 of 3</span>
+                        <div class="quiz-progress"><div class="progress-bar" id="quizProgress"></div></div>
+                    </div>
+                    <h3 class="quiz-question" id="quizQuestion">Question Text</h3>
+                    <div class="quiz-options-grid" id="quizOptions">
+                        <!-- Dynamic choices -->
+                    </div>
+                </div>
+                <div class="quiz-result hidden" id="quizResult">
+                    <span class="quiz-badge success"><i class="fa-solid fa-check"></i> Recommended For You</span>
+                    <h3 id="recommendedTitle">Recommended Treatment</h3>
+                    <div class="recommended-card" id="recommendedCard">
+                        <!-- Results dynamically injected -->
+                    </div>
+                    <div class="quiz-result-actions">
+                        <button class="btn btn-primary" id="bookRecommendedBtn">Book This Therapy</button>
+                        <button class="btn btn-outline" id="restartQuizBtn">Retake Quiz</button>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="services-grid">
+                <!-- Service Card 1 -->
+                <div class="service-card animate-on-scroll" data-animation="fade-in-up">
+                    <div class="service-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1544161515-4ab6ce6db874?auto=format&fit=crop&q=80&w=600" alt="Swedish Massage">
+                        <span class="service-price">$120+</span>
+                    </div>
+                    <div class="service-content">
+                        <h3>Deep Tissue & Swedish Massage</h3>
+                        <p>A therapeutic blend of firm, slow pressure and gliding strokes targeting muscle tension, chronic stiffness, and stress knots.</p>
+                        <ul class="service-meta">
+                            <li><i class="fa-regular fa-clock"></i> 60 / 90 Mins</li>
+                            <li><i class="fa-solid fa-feather"></i> Aromatherapy Included</li>
+                        </ul>
+                        <button class="btn btn-outline btn-full open-modal-btn">Book Therapy</button>
+                    </div>
+                </div>
+
+                <!-- Service Card 2 -->
+                <div class="service-card animate-on-scroll" data-animation="fade-in-up" data-delay="100">
+                    <div class="service-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1512290923902-8a9f81dc236c?auto=format&fit=crop&q=80&w=600" alt="Botanical Facial">
+                        <span class="service-price">$95+</span>
+                    </div>
+                    <div class="service-content">
+                        <h3>Botanical Hydrating Facial</h3>
+                        <p>Deep-cleansing facial utilizing natural enzymes, steam, extraction, and custom botanical masks to restore glowing, hydrated skin.</p>
+                        <ul class="service-meta">
+                            <li><i class="fa-regular fa-clock"></i> 50 Mins</li>
+                            <li><i class="fa-solid fa-leaf"></i> 100% Organic Serums</li>
+                        </ul>
+                        <button class="btn btn-outline btn-full open-modal-btn">Book Facial</button>
+                    </div>
+                </div>
+
+                <!-- Service Card 3 -->
+                <div class="service-card animate-on-scroll" data-animation="fade-in-up" data-delay="200">
+                    <div class="service-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1600334129128-685c5582fd35?auto=format&fit=crop&q=80&w=600" alt="Hot Stone Therapy">
+                        <span class="service-price">$145</span>
+                    </div>
+                    <div class="service-content">
+                        <h3>Himalayan Hot Stone Ritual</h3>
+                        <p>Heated salt stones placed strategically along energy meridians to melt away tension, balance chakras, and improve circulation.</p>
+                        <ul class="service-meta">
+                            <li><i class="fa-regular fa-clock"></i> 75 Mins</li>
+                            <li><i class="fa-solid fa-fire-flame-simple"></i> Mineral Salt Stones</li>
+                        </ul>
+                        <button class="btn btn-outline btn-full open-modal-btn">Book Ritual</button>
+                    </div>
+                </div>
+
+                <!-- Service Card 4 -->
+                <div class="service-card animate-on-scroll" data-animation="fade-in-up">
+                    <div class="service-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1519699047748-de8e457a634e?auto=format&fit=crop&q=80&w=600" alt="Detox Mud Wrap">
+                        <span class="service-price">$130</span>
+                    </div>
+                    <div class="service-content">
+                        <h3>Mineral Detox Mud Wrap</h3>
+                        <p>Dead Sea mineral clay envelope combined with a full-body scrub to extract impurities, hydrate the dermis, and exfoliate dead cells.</p>
+                        <ul class="service-meta">
+                            <li><i class="fa-regular fa-clock"></i> 60 Mins</li>
+                            <li><i class="fa-solid fa-water"></i> Dead Sea Mud</li>
+                        </ul>
+                        <button class="btn btn-outline btn-full open-modal-btn">Book Treatment</button>
+                    </div>
+                </div>
+
+                <!-- Service Card 5 -->
+                <div class="service-card animate-on-scroll" data-animation="fade-in-up" data-delay="100">
+                    <div class="service-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1515377905703-c4788e51af15?auto=format&fit=crop&q=80&w=600" alt="Aromatherapy Ritual">
+                        <span class="service-price">$110</span>
+                    </div>
+                    <div class="service-content">
+                        <h3>Aromatherapy Restorative Session</h3>
+                        <p>Light-to-medium pressure massage employing custom-blended lavender, eucalyptus, and chamomile essential oils for anxiety relief.</p>
+                        <ul class="service-meta">
+                            <li><i class="fa-regular fa-clock"></i> 60 Mins</li>
+                            <li><i class="fa-solid fa-droplet"></i> Personalized Oils</li>
+                        </ul>
+                        <button class="btn btn-outline btn-full open-modal-btn">Book Session</button>
+                    </div>
+                </div>
+
+                <!-- Service Card 6 -->
+                <div class="service-card animate-on-scroll" data-animation="fade-in-up" data-delay="200">
+                    <div class="service-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1591343395902-1adcb454c2e4?auto=format&fit=crop&q=80&w=600" alt="Couple Wellness Package">
+                        <span class="service-price">$260</span>
+                    </div>
+                    <div class="service-content">
+                        <h3>Couple's Serenity Escape</h3>
+                        <p>Simultaneous side-by-side massages in our private couples' suite, followed by custom hydrotherapy and organic sparkling cider.</p>
+                        <ul class="service-meta">
+                            <li><i class="fa-regular fa-clock"></i> 90 Mins</li>
+                            <li><i class="fa-solid fa-glass-water"></i> Complimentary Drink</li>
+                        </ul>
+                        <button class="btn btn-outline btn-full open-modal-btn">Book Package</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section class="gallery section-padding" id="gallery">
+        <div class="container">
+            <div class="section-header center-align animate-on-scroll">
+                <span class="section-subtitle">Visual Experience</span>
+                <h2 class="section-title">Step Inside Our Sanctuary</h2>
+                <p class="section-description">A visual tour of our private treatment suites, relaxation lounges, and natural organic ingredients.</p>
+            </div>
+            
+            <div class="gallery-grid">
+                <!-- Gallery Item 1 -->
+                <div class="gallery-item animate-on-scroll" data-animation="zoom-in">
+                    <img src="https://images.unsplash.com/photo-1540555700478-4be289fbecef?auto=format&fit=crop&q=80&w=800" alt="Main Relaxation Suite" class="gallery-thumbnail">
+                    <div class="gallery-overlay">
+                        <span class="gallery-category">Suites</span>
+                        <h3>Relaxation Lounge</h3>
+                        <div class="zoom-icon"><i class="fa-solid fa-expand"></i></div>
+                    </div>
+                </div>
+
+                <!-- Gallery Item 2 -->
+                <div class="gallery-item animate-on-scroll" data-animation="zoom-in" data-delay="50">
+                    <img src="https://images.unsplash.com/photo-1600334089648-b0d9d3028eb2?auto=format&fit=crop&q=80&w=800" alt="Massage Therapy Room" class="gallery-thumbnail">
+                    <div class="gallery-overlay">
+                        <span class="gallery-category">Treatments</span>
+                        <h3>Massage Bed & Hot Stones</h3>
+                        <div class="zoom-icon"><i class="fa-solid fa-expand"></i></div>
+                    </div>
+                </div>
+
+                <!-- Gallery Item 3 -->
+                <div class="gallery-item animate-on-scroll" data-animation="zoom-in" data-delay="100">
+                    <img src="https://images.unsplash.com/photo-1515377905703-c4788e51af15?auto=format&fit=crop&q=80&w=800" alt="Herbal Oils & Aromatherapy" class="gallery-thumbnail">
+                    <div class="gallery-overlay">
+                        <span class="gallery-category">Ingredients</span>
+                        <h3>Essential Aromatherapy Oils</h3>
+                        <div class="zoom-icon"><i class="fa-solid fa-expand"></i></div>
+                    </div>
+                </div>
+
+                <!-- Gallery Item 4 -->
+                <div class="gallery-item animate-on-scroll" data-animation="zoom-in">
+                    <img src="https://images.unsplash.com/photo-1512290923902-8a9f81dc236c?auto=format&fit=crop&q=80&w=800" alt="Botanical Facial Treatment" class="gallery-thumbnail">
+                    <div class="gallery-overlay">
+                        <span class="gallery-category">Skincare</span>
+                        <h3>Facial Cleansing</h3>
+                        <div class="zoom-icon"><i class="fa-solid fa-expand"></i></div>
+                    </div>
+                </div>
+
+                <!-- Gallery Item 5 -->
+                <div class="gallery-item animate-on-scroll" data-animation="zoom-in" data-delay="50">
+                    <img src="https://images.unsplash.com/photo-1519699047748-de8e457a634e?auto=format&fit=crop&q=80&w=800" alt="Herbal Steam Bath & Sauna" class="gallery-thumbnail">
+                    <div class="gallery-overlay">
+                        <span class="gallery-category">Amenities</span>
+                        <h3>Infused Thermal Waters</h3>
+                        <div class="zoom-icon"><i class="fa-solid fa-expand"></i></div>
+                    </div>
+                </div>
+
+                <!-- Gallery Item 6 -->
+                <div class="gallery-item animate-on-scroll" data-animation="zoom-in" data-delay="100">
+                    <img src="https://images.unsplash.com/photo-1600334129128-685c5582fd35?auto=format&fit=crop&q=80&w=800" alt="Relaxation Tea Corner" class="gallery-thumbnail">
+                    <div class="gallery-overlay">
+                        <span class="gallery-category">Lounge</span>
+                        <h3>Organic Herbal Tea Corner</h3>
+                        <div class="zoom-icon"><i class="fa-solid fa-expand"></i></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Google Reviews Badge & Testimonials -->
+    <section class="testimonials section-padding section-bg" id="testimonials">
+        <div class="container">
+            <div class="section-header center-align animate-on-scroll">
+                <span class="section-subtitle">Client Stories</span>
+                <h2 class="section-title">What Our Guests Say</h2>
+                <p class="section-description">Aura Spa is proud of our 5-star reputation in Austin. Read the real experiences of our guests.</p>
+            </div>
+
+            <!-- Google Reviews Summary Badge -->
+            <div class="google-reviews-badge animate-on-scroll">
+                <div class="google-logo">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/c/c1/Google_%22G%22_logo.svg" alt="Google logo" width="32" height="32">
+                </div>
+                <div class="reviews-rating">
+                    <span class="stars-val">4.9</span>
+                    <div class="star-rating">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star-half-stroke"></i>
+                    </div>
+                    <span class="reviews-count">Based on 320+ Google Reviews</span>
+                </div>
+            </div>
+            
+            <div class="testimonials-grid">
+                <!-- Testimonial 1 -->
+                <div class="testimonial-card animate-on-scroll" data-animation="fade-in-up">
+                    <div class="quote-icon"><i class="fa-solid fa-quote-left"></i></div>
+                    <div class="star-rating">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                    </div>
+                    <p class="testimonial-text">"The Himalayan Hot Stone Ritual here is magical. The moment you walk in, the scent of lavender instantly calms you. Professional therapists, peaceful environment, and absolute value for money. Aura is now my monthly routine."</p>
+                    <div class="client-info">
+                        <div class="client-avatar">
+                            <span class="avatar-fallback">SH</span>
+                        </div>
+                        <div>
+                            <h4>Sarah Hopkins</h4>
+                            <span class="client-status"><i class="fa-solid fa-circle-check"></i> Verified Google Guest</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Testimonial 2 -->
+                <div class="testimonial-card animate-on-scroll" data-animation="fade-in-up" data-delay="100">
+                    <div class="quote-icon"><i class="fa-solid fa-quote-left"></i></div>
+                    <div class="star-rating">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                    </div>
+                    <p class="testimonial-text">"As a programmer sitting in a chair 10 hours a day, I suffer from severe shoulder knots. Their Deep Tissue massage was precisely what I needed. They actually listened to my pain areas and targeted them expertly."</p>
+                    <div class="client-info">
+                        <div class="client-avatar">
+                            <span class="avatar-fallback">MC</span>
+                        </div>
+                        <div>
+                            <h4>Marcus Chen</h4>
+                            <span class="client-status"><i class="fa-solid fa-circle-check"></i> Verified Google Guest</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Testimonial 3 -->
+                <div class="testimonial-card animate-on-scroll" data-animation="fade-in-up" data-delay="200">
+                    <div class="quote-icon"><i class="fa-solid fa-quote-left"></i></div>
+                    <div class="star-rating">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                    </div>
+                    <p class="testimonial-text">"I booked the Botanical Facial last Friday. My skin was dry and broken out, but by Sunday, it felt so soft and deeply hydrated. The esthetician was very informative about skin health without pushing products!"</p>
+                    <div class="client-info">
+                        <div class="client-avatar">
+                            <span class="avatar-fallback">EB</span>
+                        </div>
+                        <div>
+                            <h4>Emily Bennett</h4>
+                            <span class="client-status"><i class="fa-solid fa-circle-check"></i> Verified Google Guest</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="faq section-padding" id="faq">
+        <div class="container">
+            <div class="section-header center-align animate-on-scroll">
+                <span class="section-subtitle">FAQ</span>
+                <h2 class="section-title">Commonly Asked Questions</h2>
+                <p class="section-description">Everything you need to know about booking, cancellation policies, and preparing for your spa session.</p>
+            </div>
+            
+            <div class="faq-accordion-wrapper animate-on-scroll">
+                <!-- FAQ Item 1 -->
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>How early should I arrive before my appointment?</span>
+                        <span class="faq-icon"><i class="fa-solid fa-plus"></i></span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>We recommend arriving 15 minutes before your scheduled appointment. This gives you ample time to check in, fill out a brief intake form regarding your preferences and medical history, change, and relax in our quiet lounge with a warm cup of herbal tea.</p>
+                    </div>
+                </div>
+
+                <!-- FAQ Item 2 -->
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>What is your cancellation or rescheduling policy?</span>
+                        <span class="faq-icon"><i class="fa-solid fa-plus"></i></span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>We require a 24-hour notice to cancel or reschedule appointments. Cancellations made within less than 24 hours will incur a fee equal to 50% of the reserved treatment price. No-shows are charged at the full rate of the scheduled service.</p>
+                    </div>
+                </div>
+
+                <!-- FAQ Item 3 -->
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>Are gratuities (tips) included in the service cost?</span>
+                        <span class="faq-icon"><i class="fa-solid fa-plus"></i></span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>No, gratuities are not included in the standard service prices. Gratuity is entirely at your discretion as an expression of satisfaction for your treatment. A standard tip in wellness industries is typically 15% to 20% of the service cost.</p>
+                    </div>
+                </div>
+
+                <!-- FAQ Item 4 -->
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>Do I need to undress completely for my massage?</span>
+                        <span class="faq-icon"><i class="fa-solid fa-plus"></i></span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>You should undress to your level of comfort. Our therapists are trained in professional draping procedures. You will be fully covered with a soft sheet throughout the massage, and only the specific area of your body being worked on will be exposed.</p>
+                    </div>
+                </div>
+
+                <!-- FAQ Item 5 -->
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>Can I request a specific gender for my therapist?</span>
+                        <span class="faq-icon"><i class="fa-solid fa-plus"></i></span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Absolutely. Your absolute relaxation and mental comfort are our primary goals. When booking your appointment online or by phone, you can choose a male or female therapist, or simply select "Any Therapist" for the quickest availability.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact & Map Section -->
+    <section class="contact section-padding section-bg" id="contact">
+        <div class="container">
+            <div class="grid-2">
+                <!-- Contact Info Panel -->
+                <div class="contact-info-panel animate-on-scroll" data-animation="fade-in-left">
+                    <span class="section-subtitle">Reach Us</span>
+                    <h2 class="section-title">Begin Your Recovery Journey</h2>
+                    <p class="section-text">Contact us via email, phone, or drop by our lounge. We look forward to helping you recover, recharge, and renew.</p>
+                    
+                    <div class="contact-details">
+                        <div class="contact-detail-item">
+                            <div class="contact-icon"><i class="fa-solid fa-phone"></i></div>
+                            <div class="contact-text">
+                                <h4>Call or Text</h4>
+                                <p><a href="tel:+15125550199">(512) 555-0199</a></p>
+                            </div>
+                        </div>
+                        <div class="contact-detail-item">
+                            <div class="contact-icon"><i class="fa-solid fa-envelope"></i></div>
+                            <div class="contact-text">
+                                <h4>Email Us</h4>
+                                <p><a href="mailto:info@auraspalounge.com">info@auraspalounge.com</a></p>
+                            </div>
+                        </div>
+                        <div class="contact-detail-item">
+                            <div class="contact-icon"><i class="fa-solid fa-location-dot"></i></div>
+                            <div class="contact-text">
+                                <h4>Our Sanctuary</h4>
+                                <p>102 Serenity Lane, Suite A<br>Austin, TX 78701</p>
+                            </div>
+                        </div>
+                        <div class="contact-detail-item">
+                            <div class="contact-icon"><i class="fa-regular fa-clock"></i></div>
+                            <div class="contact-text">
+                                <h4>Opening Hours</h4>
+                                <p>Monday - Friday: 9:00 AM - 9:00 PM<br>Saturday - Sunday: 9:00 AM - 6:00 PM</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Embedded Google Map -->
+                    <div class="map-container">
+                        <iframe 
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d110204.73812061099!2d-97.83853110901594!3d30.301323326168536!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8644b599a0cc5bc9%3A0x48b37459e0e8022f!2sAustin%2C%20TX!5e0!3m2!1sen!2sus!4v1684349202392!5m2!1sen!2sus" 
+                            width="100%" 
+                            height="240" 
+                            style="border:0;" 
+                            allowfullscreen="" 
+                            loading="lazy" 
+                            referrerpolicy="no-referrer-when-downgrade"
+                            title="Aura Spa Location Map">
+                        </iframe>
+                    </div>
+                </div>
+                
+                <!-- Contact Forms Panel -->
+                <div class="contact-forms-panel animate-on-scroll" data-animation="fade-in-right">
+                    <div class="form-wrapper">
+                        <h3>Send a Message</h3>
+                        <form id="contactForm" class="styled-form">
+                            <div class="form-group">
+                                <label for="contactName">Full Name *</label>
+                                <input type="text" id="contactName" name="name" placeholder="John Doe" required>
+                            </div>
+                            <div class="grid-2 gap-small">
+                                <div class="form-group">
+                                    <label for="contactEmail">Email Address *</label>
+                                    <input type="email" id="contactEmail" name="email" placeholder="john@example.com" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="contactPhone">Phone Number *</label>
+                                    <input type="tel" id="contactPhone" name="phone" placeholder="(512) 555-0199" required>
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <label for="contactSubject">Subject</label>
+                                <select id="contactSubject" name="subject">
+                                    <option value="general">General Inquiry</option>
+                                    <option value="booking">Booking Assistance</option>
+                                    <option value="membership">Memberships / Packages</option>
+                                    <option value="event">Corporate Events / Private Parties</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label for="contactMessage">Message *</label>
+                                <textarea id="contactMessage" name="message" rows="5" placeholder="How can we help you relax today?" required></textarea>
+                            </div>
+                            <button type="submit" class="btn btn-primary btn-full"><i class="fa-solid fa-paper-plane"></i> Send Message</button>
+                        </form>
+                        <div id="formFeedback" class="form-feedback hidden"></div>
+                    </div>
+                    
+                    <!-- Newsletter Form Inside -->
+                    <div class="newsletter-wrapper">
+                        <h3>Subscribe to Our Newsletter</h3>
+                        <p>Receive exclusive promotions, wellness tips, and $15 off your next massage booking!</p>
+                        <form id="newsletterForm" class="newsletter-form">
+                            <input type="email" id="newsletterEmail" placeholder="Your Email Address" required>
+                            <button type="submit" class="btn btn-primary">Subscribe</button>
+                        </form>
+                        <div id="newsletterFeedback" class="form-feedback hidden"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-top">
+            <div class="footer-brand">
+                <a href="#" class="logo">
+                    <span class="gold-text">AURA</span> <span class="thin-text">Spa & Lounge</span>
+                </a>
+                <p class="footer-desc">Crafting moments of profound wellness, luxury, and physical recovery. Enjoy bespoke botanical therapeutic treatments in Austin, Texas.</p>
+                <div class="social-links">
+                    <a href="https://facebook.com" target="_blank" rel="noopener" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="https://instagram.com" target="_blank" rel="noopener" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="https://twitter.com" target="_blank" rel="noopener" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+                    <a href="https://pinterest.com" target="_blank" rel="noopener" aria-label="Pinterest"><i class="fa-brands fa-pinterest-p"></i></a>
+                </div>
+            </div>
+            
+            <div class="footer-links">
+                <h3>Quick Navigation</h3>
+                <ul>
+                    <li><a href="#"><i class="fa-solid fa-chevron-right"></i> Home</a></li>
+                    <li><a href="#about"><i class="fa-solid fa-chevron-right"></i> Our Story</a></li>
+                    <li><a href="#services"><i class="fa-solid fa-chevron-right"></i> Services & Pricing</a></li>
+                    <li><a href="#gallery"><i class="fa-solid fa-chevron-right"></i> Photos</a></li>
+                    <li><a href="#testimonials"><i class="fa-solid fa-chevron-right"></i> Reviews</a></li>
+                    <li><a href="#faq"><i class="fa-solid fa-chevron-right"></i> FAQs</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-services-links">
+                <h3>Our Treatments</h3>
+                <ul>
+                    <li><a href="#services"><i class="fa-solid fa-chevron-right"></i> Deep Tissue Massage</a></li>
+                    <li><a href="#services"><i class="fa-solid fa-chevron-right"></i> Swedish Therapeutic</a></li>
+                    <li><a href="#services"><i class="fa-solid fa-chevron-right"></i> Botanical Facials</a></li>
+                    <li><a href="#services"><i class="fa-solid fa-chevron-right"></i> Hot Stone Rituals</a></li>
+                    <li><a href="#services"><i class="fa-solid fa-chevron-right"></i> Dead Sea Mud Wraps</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-contact">
+                <h3>Visit Us</h3>
+                <p><i class="fa-solid fa-location-dot"></i> 102 Serenity Lane, Suite A<br>Austin, TX 78701</p>
+                <p><i class="fa-solid fa-phone"></i> <a href="tel:+15125550199">(512) 555-0199</a></p>
+                <p><i class="fa-solid fa-envelope"></i> <a href="mailto:info@auraspalounge.com">info@auraspalounge.com</a></p>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <div class="container">
+                <p class="copyright">&copy; 2026 Aura Spa & Lounge. All Rights Reserved. Designed by Antigravity AI.</p>
+                <div class="footer-bottom-links">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Interactive Lightbox Modal -->
+    <div class="lightbox" id="galleryLightbox">
+        <button class="lightbox-close" aria-label="Close Lightbox">&times;</button>
+        <button class="lightbox-prev" aria-label="Previous Image"><i class="fa-solid fa-chevron-left"></i></button>
+        <div class="lightbox-content">
+            <img src="" alt="Expanded View" id="lightboxImage">
+            <p class="lightbox-caption" id="lightboxCaption">Caption Text</p>
+        </div>
+        <button class="lightbox-next" aria-label="Next Image"><i class="fa-solid fa-chevron-right"></i></button>
+    </div>
+
+    <!-- Booking Appointment Modal -->
+    <div class="modal" id="bookingModal">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h3><i class="fa-regular fa-calendar-check gold-text"></i> Book Appointment</h3>
+                    <button class="modal-close" id="closeBookingModal" aria-label="Close Modal">&times;</button>
+                </div>
+                <div class="modal-body">
+                    <form id="bookingForm" class="styled-form">
+                        <div class="form-group">
+                            <label for="bookName">Your Name *</label>
+                            <input type="text" id="bookName" name="name" required placeholder="Jane Doe">
+                        </div>
+                        <div class="grid-2 gap-small">
+                            <div class="form-group">
+                                <label for="bookEmail">Email Address *</label>
+                                <input type="email" id="bookEmail" name="email" required placeholder="jane@example.com">
+                            </div>
+                            <div class="form-group">
+                                <label for="bookPhone">Phone Number *</label>
+                                <input type="tel" id="bookPhone" name="phone" required placeholder="(512) 555-0199">
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="bookService">Select Treatment *</label>
+                            <select id="bookService" name="service" required>
+                                <option value="" disabled selected>-- Select a Treatment --</option>
+                                <option value="deep-tissue">Deep Tissue & Swedish Massage ($120+)</option>
+                                <option value="botanical-facial">Botanical Hydrating Facial ($95+)</option>
+                                <option value="hot-stone">Himalayan Hot Stone Ritual ($145)</option>
+                                <option value="mud-wrap">Mineral Detox Mud Wrap ($130)</option>
+                                <option value="aromatherapy">Aromatherapy Restorative Session ($110)</option>
+                                <option value="couple-escape">Couple's Serenity Escape ($260)</option>
+                            </select>
+                        </div>
+                        <div class="grid-2 gap-small">
+                            <div class="form-group">
+                                <label for="bookDate">Select Date *</label>
+                                <input type="date" id="bookDate" name="date" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="bookTime">Preferred Time Slot *</label>
+                                <select id="bookTime" name="time" required>
+                                    <option value="" disabled selected>-- Select Time --</option>
+                                    <option value="09:00">09:00 AM</option>
+                                    <option value="11:00">11:00 AM</option>
+                                    <option value="13:00">01:00 PM</option>
+                                    <option value="15:00">03:00 PM</option>
+                                    <option value="17:00">05:00 PM</option>
+                                    <option value="19:00">07:00 PM</option>
+                                </select>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="bookNotes">Special Notes or Requests (Optional)</label>
+                            <textarea id="bookNotes" name="notes" rows="3" placeholder="Let us know of any injuries, allergies, or specific focus areas..."></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-full">Submit Booking Request</button>
+                    </form>
+                    <div id="bookingFeedback" class="form-feedback hidden"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- AI Concierge Floating Widget -->
+    <div class="ai-widget-container" id="aiWidgetContainer">
+        <button class="ai-widget-toggle animate-pulse" id="aiWidgetToggle" aria-label="Open Chatbot">
+            <i class="fa-solid fa-sparkles"></i>
+            <span class="pulse-ring"></span>
+        </button>
+        <div class="ai-chat-window hidden" id="aiChatWindow">
+            <div class="chat-header">
+                <div class="chat-header-info">
+                    <div class="avatar"><i class="fa-solid fa-leaf"></i></div>
+                    <div>
+                        <h4>Aura AI Concierge</h4>
+                        <span class="status-dot">Online</span>
+                    </div>
+                </div>
+                <button class="chat-close" id="closeChatBtn" aria-label="Close Chat">&times;</button>
+            </div>
+            <div class="chat-messages" id="chatMessages">
+                <div class="msg system">Welcome to Aura Spa. I am your AI Wellness Guide. Ask me about our treatments, booking, hours, or locations! Try typing <strong>"massage"</strong> or <strong>"hours"</strong>.</div>
+            </div>
+            <div class="chat-input-wrapper">
+                <input type="text" id="chatInput" placeholder="Ask a question..." aria-label="Chat input">
+                <button id="sendChatBtn" aria-label="Send"><i class="fa-solid fa-paper-plane"></i></button>
+            </div>
+            <div class="chat-footer">
+                <span>Need a human? <a href="https://wa.me/15125550199?text=Hello,%20I%20would%20like%20to%20speak%20to%20a%20member%20of%20the%20reception%20team." target="_blank" rel="noopener">Connect via WhatsApp <i class="fa-brands fa-whatsapp"></i></a></span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Back to Top Button -->
+    <button class="back-to-top" id="backToTop" aria-label="Back to Top">
+        <i class="fa-solid fa-arrow-up"></i>
+    </button>
+
+    <!-- Custom JS -->
+    <script src="script.js"></script>
+</body>
+</html>
