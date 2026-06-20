@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Local Business Website & Live Pitch Project: Aura Spa & Lounge
 
 A premium, modern, and fully responsive landing page built for **Aura Spa & Lounge**, a luxury local wellness business located in **Austin, Texas**. Designed with mobile-first responsiveness, rich dark-mode aesthetics, custom CSS transitions, and fully functional JavaScript integrations.
@@ -88,3 +89,7 @@ To launch this website live on GitHub Pages:
   * Accent/Buttons: Gold Gradient (`#c5a880` to `#a28258`)
   * Borders/Grid dividers: Translucent Gold (`rgba(197, 168, 128, 0.15)`)
 * **Grid Breakpoints**: Mobile (`<480px`), Tablet (`<768px`), Desktop (`>1024px`).
+=======
+# Local-Business-Website-Live-Pitch-Project
+This project is a professional website for a local business. It showcases services, customer reviews, and contact details in a simple, mobile-friendly design. The website helps attract new customers, improve online visibility, increase bookings and inquiries, and build trust through a strong online presence.
+>>>>>>> 80940c2f626d80a2dcb10cb644ec0c10b276157c
